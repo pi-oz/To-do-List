@@ -1,0 +1,66 @@
+#title {
+  text-align:center;
+}
+
+#main_element {
+    padding: 8px;
+    border-radius: 7px;
+    text-align: center;
+    border: 1px solid;
+    box-sizing: border-box;
+    width:fit-content;
+    margin: auto;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(6px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+#task_list {
+    margin: 4px;
+}
+
+#each_task {
+    height: 40px;
+    padding: 5px;
+    margin: 3px;
+    border: 1px solid;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+
+img {
+    object-fit: cover;
+    object-position: center;
+    margin: auto;
+    
+}
+body {
+    background-image: url('https://wallpapers-clan.com/wp-content/uploads/2024/07/astronaut-galaxy-sea-desktop-wallpaper-cover.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#loading{
+    padding: 2px;
+    border: 1px solid;
+    border-radius: 5px;
+    margin-top: 3px;
+    color: rgb(60, 4, 62);
+    background-color: rgb(203, 71, 124);
+    width: 0%;
+    transition: width 0.3s ease;
+    
+}
+
+#delete_button{
+    border: 1px solid;
+    border-radius: 6px;
+    background:transparent;
+}
